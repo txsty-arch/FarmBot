@@ -1,4 +1,4 @@
-# Clasher_Final
+# FarmBot
 
 Python-Bot, der einen automatisierten Farmprozess in **Clash of Clans** umsetzt.
 Der Bot erkennt den Spielzustand ausschließlich über **Bildverarbeitung mit OpenCV**
